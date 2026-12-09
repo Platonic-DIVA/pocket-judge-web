@@ -19,7 +19,7 @@ body {
   font-size: 1.5em; /* currently ems cause chrome bug misinterpreting rems on body element */
   line-height: 1.6;
   font-weight: 400;
-  font-family: Spiegel;
+  font-family: "Roboto", "HelveticaNeue", "Helvetica Neue", Helvetica, Arial, sans-serif, Spiegel;
   color: #FFFFFF;
 }
 
@@ -106,6 +106,7 @@ html {
   background-size:cover;
 }
 body {
+  font-family: "Spiegel", sans-serif;
   max-width:800px;
   margin:25px auto;
 }
