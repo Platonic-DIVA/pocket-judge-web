@@ -116,7 +116,6 @@ body {
 }
 header, #content, footer { 
   background: rgba(0,0,0,.8); 
-  padding:25px;
   color:#FFFFFF; 
 }
 iframe {
@@ -155,7 +154,7 @@ ul.main-menu li a.active {
 }
 /* Top Header */
 .top-header {
-    position: fixed;
+    position: absolute;
     top: 0;
     left: 0;
     width: 100%;
