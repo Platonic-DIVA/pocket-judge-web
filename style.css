@@ -14,7 +14,7 @@
     font-family: "Spiegel";
     src: url("./assets/fonts/Spiegel_TT_Bold.ttf") format("truetype");
     font-weight: 700;
-    font-style: normal;
+    font-style: bold;
 }
 html {
   font-size: 62.5%;
