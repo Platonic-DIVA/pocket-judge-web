@@ -25,12 +25,7 @@ body {
   font-weight: 400;
   font-family: "Spiegel", sans-serif;
   color: #FFFFFF;
-}
-
-/* Keep all text elements and form controls on the Spiegel typeface. */
-body,
-body * {
-  font-family: "Spiegel", sans-serif;
+  padding-top: 70px;
 }
 
 /**
