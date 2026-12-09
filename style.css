@@ -114,10 +114,15 @@ body {
   max-width:800px;
   margin:25px auto;
 }
-header, #content, footer { 
+header, #content { 
   background: rgba(0,0,0,.8); 
   color:#FFFFFF; 
 }
+footer {
+  background: rgba(0,0,0,.8); 
+  color: #7F8082;
+}
+
 iframe {
   max-width:100%;
 }
