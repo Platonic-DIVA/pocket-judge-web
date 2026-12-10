@@ -50,12 +50,7 @@ io/pocket-judge-web/">Pocket Judge</a></h1>
             <h2>Home</h2>
             <p>
               A Riftbound Judge-focused mobile application with hyperlinked rules and policy documents. Examples and linked rules are formatted for accessibility, and each FAQ released by Riot is available in the app for ease of use. Features a full Card Gallery with Errata and Bans accurately reflected, and a robust syntax search to obtain accurate card text without a hassle!
-            </p>
-			  <ul class="product">
-        		<li><a href="#cr">Core Rules</a></li>
-        		<li><a href="#tr">Tournament Rules</a></li>
-        		<li><a href="#card">Card Gallery</a></li>		
- 			  </ul>    
+            </p>		 
           </div>
           
           <div id="about" class="content-region hide">
@@ -71,15 +66,27 @@ io/pocket-judge-web/">Pocket Judge</a></h1>
             <p>
               Pellentesque nec nam aliquam sem et tortor consequat. Quisque sagittis purus sit amet volutpat consequat. Magna eget est lorem ipsum dolor. 
             </p>
-          </div>
-			
-          <div id="cr" class="content-region hide">
-            <h2>Core Rules</h2>
-            <p>
-              <img src="assets/img/CR1.jpg" width="300" height="auto" alt="Depection of the Core Rules">. 
-            </p>
-          </div>
-
+		  </div>
+	<div class="menu-buttons">
+  		<button onclick="showMenu('core')">
+    		Core Rules
+  		</button>
+  		<button onclick="showMenu('tourney')">
+    		Tournament Rules
+  		</button>
+	</div>
+		<div id="core" class="content active">
+  			 <div class="image-pair">
+    			<img src="assets/img/CR1.jpg" width="300" height="auto" alt="Depection of the Core Rules">. 
+    			<img src="assets/img/CR2.jpg" width="300" height="auto" alt="Depection of the Core Rules Search">. 
+  			</div>
+		</div>
+		<div id="tourney" class="content">
+  			 <div class="image-pair">
+  			 	<img src="tourney1.jpg" alt="Tourney image 1">
+    			<img src="tourney2.jpg" alt="Tourney image 2">
+ 		     </div>
+		   </div>
         </div>
       </div>
     </div>
