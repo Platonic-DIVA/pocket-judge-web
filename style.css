@@ -150,6 +150,28 @@ ul.main-menu li a.active {
   color:#EC7D24;
   border-bottom-color:#EF6D3D;
 }
+ul.product {
+  margin: 30px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: left;
+  list-style: none;
+}
+ul.product li a {
+  margin-right:20px;
+  font-size:2.4rem;
+  font-weight: 700;
+  border-bottom: solid transparent 3px;
+  color:#cfd2da;
+}
+ul.product li a:hover {
+  color:#C06011;
+}
+ul.product li a.active {
+  color:#EC7D24;
+  border-bottom-color:#EF6D3D;
+}
 
 /* Utility classes */
 .hide {
