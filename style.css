@@ -181,4 +181,6 @@ ul.main-menu li a.active {
     color: #EC7D24;
 }
 
-
+.top-header h1 a {
+    font-weight: 700;
+}
