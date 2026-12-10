@@ -138,15 +138,16 @@ ul.main-menu {
 }
 ul.main-menu li a {
   margin-right:20px;
-  font-size:2.0rem;
+  font-size:2.4rem;
+  font-weight: 700;
   border-bottom: solid transparent 3px;
   color:#cfd2da;
 }
 ul.main-menu li a:hover {
-  color:#FFFFFF;
+  color:#C06011;
 }
 ul.main-menu li a.active {
-  color:#FFFFFF;
+  color:#EC7D24;
   border-bottom-color:#EF6D3D;
 }
 
@@ -175,7 +176,7 @@ ul.main-menu li a.active {
 .top-header h1 {
     margin: 0;
     font-size: 2.4rem;
-	font-weight: bold;
+	font-weight: 700;
     color: #EC7D24;
 }
 
