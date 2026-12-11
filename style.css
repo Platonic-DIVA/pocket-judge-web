@@ -34,7 +34,7 @@ body {
 a {
   font-weight: normal;
   text-decoration: none; 
-  color:#EF6D3D;
+  color:#EC7A21;
 }
 a:focus {
   outline: thin dotted;
@@ -148,7 +148,7 @@ ul.main-menu li a:hover {
 }
 ul.main-menu li a.active {
   color:#EC7D24;
-  border-bottom-color:#EF6D3D;
+  border-bottom-color:#EC7A21;
 }
 ul.product {
   margin: 30px;
@@ -170,7 +170,7 @@ ul.product li a:hover {
 }
 ul.product li a.active {
   color:#EC7D24;
-  border-bottom-color:#EF6D3D;
+  border-bottom-color:#EC7A21;
 }
 
 /* Utility classes */
@@ -283,6 +283,11 @@ ul.product li a.active {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
   gap: 16px;
+}
+
+#core .image-gallery {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 236px));
+  justify-content: center;
 }
 
 .gallery-item {
