@@ -27,3 +27,35 @@
   });
   
 })(jQuery);
+
+function showMenu(tabName) {
+  document.querySelectorAll('.tab-button').forEach(function (button) {
+    var isActive = button.dataset.tab === tabName;
+    button.classList.toggle('active', isActive);
+    button.setAttribute('aria-selected', String(isActive));
+  });
+
+  document.querySelectorAll('.tab-panel').forEach(function (panel) {
+    var isActive = panel.id === tabName;
+    panel.classList.toggle('active', isActive);
+    panel.hidden = !isActive;
+  });
+}
+
+document.querySelectorAll('.tab-button').forEach(function (button, index, buttons) {
+  button.addEventListener('click', function () {
+    showMenu(button.dataset.tab);
+  });
+
+  button.addEventListener('keydown', function (event) {
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') {
+      return;
+    }
+
+    event.preventDefault();
+    var offset = event.key === 'ArrowRight' ? 1 : -1;
+    var nextIndex = (index + offset + buttons.length) % buttons.length;
+    buttons[nextIndex].focus();
+    showMenu(buttons[nextIndex].dataset.tab);
+  });
+});
