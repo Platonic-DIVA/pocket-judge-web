@@ -262,13 +262,15 @@ ul.product li a.active {
 }
 
 .top-header-logo {
-  flex:0 0 70px;
-  width:70px;
-  height:70px;
+  flex:0 0 48px;
+  width:48px;
+  height:48px;
 }
 
 .top-header-logo img {
   display:block;
+  width:48px;
+  height:48px;
 }
 
 .app-gallery-title {
@@ -526,6 +528,72 @@ ul.product li a.active {
 }
 
 @media (max-width: 600px) {
+  body {
+    padding-top: 120px;
+  }
+
+  .top-header {
+    height: auto;
+    min-height: 70px;
+    padding: 8px 16px 10px;
+    display: grid;
+    grid-template-columns: max-content 40px minmax(0, 1fr);
+    grid-template-areas:
+      "title logo spacer"
+      "menu menu menu";
+    column-gap: 8px;
+    row-gap: 2px;
+  }
+
+  .top-header h1 {
+    grid-area: title;
+    justify-self: start;
+    font-size: 2rem;
+  }
+
+  .top-header h1 a {
+    font-size: 2rem;
+  }
+
+  .top-header-logo {
+    grid-area: logo;
+    width: 40px;
+    height: 40px;
+    flex-basis: 40px;
+  }
+
+  .top-header-logo img {
+    width: 40px;
+    height: 40px;
+  }
+
+  ul.main-menu {
+    grid-area: menu;
+    width: 100%;
+    margin: 0;
+    justify-content: space-between;
+    gap: 4px 12px;
+  }
+
+  ul.main-menu li a {
+    margin-right: 0;
+    font-size: 1.8rem;
+  }
+
+  body:not(.app-page) #about,
+  body:not(.app-page) #contact,
+  .home-content-panel {
+    padding: 18px 16px;
+    box-sizing: border-box;
+  }
+
+  footer {
+    width: auto;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 8px 16px;
+  }
+
   .menu-buttons {
     grid-template-columns: 1fr;
     padding: 18px 16px 14px;
