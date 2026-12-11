@@ -8,6 +8,7 @@
     src: url("./assets/fonts/Spiegel_TT_Regular.ttf") format("truetype");
     font-weight: 400;
     font-style: normal;
+    font-display: swap;
 }
 
 @font-face {
@@ -15,6 +16,7 @@
     src: url("./assets/fonts/Spiegel_TT_Bold.ttf") format("truetype");
     font-weight: 700;
     font-style: normal;
+    font-display: swap;
 }
 html {
   font-size: 62.5%;
@@ -126,7 +128,7 @@ body::before {
   z-index:-1;
   pointer-events:none;
   background-color:#000000;
-  background-image:url("assets/background.jpg");
+  background-image:url("assets/background.webp");
   background-position:calc(50% - 24px) center;
   background-repeat:no-repeat;
   background-size:cover;
@@ -429,6 +431,7 @@ ul.product li a.active {
   gap: 4px;
   padding: 14px 18px;
   text-align: left;
+  font: inherit;
   transition: border-color 160ms ease, background 160ms ease, color 160ms ease;
 }
 
@@ -488,6 +491,67 @@ ul.product li a.active {
   width: 100%;
   height: auto;
   object-fit: cover;
+}
+
+.image-expand-button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+  font: inherit;
+}
+
+.image-expand-button:focus-visible {
+  outline: 3px solid #EC7A21;
+  outline-offset: -3px;
+}
+
+.image-lightbox {
+  max-width: 94vw;
+  max-height: 92vh;
+  padding: 48px 16px 16px;
+  border: 1px solid rgba(207, 210, 218, 0.3);
+  border-radius: 12px;
+  box-sizing: border-box;
+  background: #111c25;
+  color: #FFFFFF;
+}
+
+.image-lightbox::backdrop {
+  background: rgba(0, 0, 0, 0.82);
+}
+
+.image-lightbox img {
+  display: block;
+  max-width: calc(94vw - 32px);
+  max-height: calc(92vh - 64px);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.image-lightbox-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid rgba(207, 210, 218, 0.35);
+  border-radius: 50%;
+  background: #172735;
+  color: #FFFFFF;
+  cursor: pointer;
+  font: inherit;
+  font-size: 2.8rem;
+  line-height: 1;
+}
+
+.image-lightbox-close:focus-visible {
+  outline: 3px solid #EC7A21;
+  outline-offset: 3px;
 }
 
 .gallery-item figcaption {

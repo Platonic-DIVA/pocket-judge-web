@@ -5,10 +5,8 @@
     <title>Features - Pocket Judge - Riftbound</title>
     <meta name="description" content="A Riftbound companion app for Judges">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="icon" type="image/png" href="assets/logo.jpg">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" rel="stylesheet" type="text/css">
+    <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
     <link href="style.css" rel="stylesheet" type="text/css">
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
   </head>
   <body class="app-page">
     <header class="top-header">
@@ -51,11 +49,15 @@
           <section id="core" class="tab-panel active" role="tabpanel" aria-labelledby="tab-core">
             <div class="image-gallery">
               <figure class="gallery-item">
-                <img src="assets/img/CR1.jpg" alt="Core Rules">
+                <button class="image-expand-button" type="button" aria-label="Expand Core Rules image">
+                  <img src="assets/img/CR1.webp" width="900" height="1754" loading="lazy" decoding="async" alt="Core Rules">
+                </button>
                 <figcaption>Core Rules</figcaption>
               </figure>
               <figure class="gallery-item">
-                <img src="assets/img/CR2.jpg" alt="Core Rules search">
+                <button class="image-expand-button" type="button" aria-label="Expand Core Rules search image">
+                  <img src="assets/img/CR2.webp" width="900" height="1754" loading="lazy" decoding="async" alt="Core Rules search">
+                </button>
                 <figcaption>Core Rules Search</figcaption>
               </figure>
             </div>
@@ -63,15 +65,21 @@
           <section id="tourney" class="tab-panel" role="tabpanel" aria-labelledby="tab-tourney" hidden>
             <div class="image-gallery">
               <figure class="gallery-item">
-                <img src="assets/img/TR1.jpg" alt="Tournament Rules">
+                <button class="image-expand-button" type="button" aria-label="Expand Tournament Rules image">
+                  <img src="assets/img/TR1.webp" width="900" height="1754" loading="lazy" decoding="async" alt="Tournament Rules">
+                </button>
                 <figcaption>Tournament Rules</figcaption>
               </figure>
               <figure class="gallery-item">
-                <img src="assets/img/TR2.jpg" alt="Tournament Rules warning reference">
+                <button class="image-expand-button" type="button" aria-label="Expand Tournament Rules search image">
+                  <img src="assets/img/TR2.webp" width="900" height="1754" loading="lazy" decoding="async" alt="Tournament Rules warning reference">
+                </button>
                 <figcaption>Tournament Rules Search</figcaption>
               </figure>
               <figure class="gallery-item">
-                <img src="assets/img/TR3.jpg" alt="Tournament Rules penalty index">
+                <button class="image-expand-button" type="button" aria-label="Expand Tournament Rules penalty index image">
+                  <img src="assets/img/TR3.webp" width="900" height="1754" loading="lazy" decoding="async" alt="Tournament Rules penalty index">
+                </button>
                 <figcaption>Tournament Rules Penalty Index</figcaption>
               </figure>
             </div>
@@ -79,15 +87,21 @@
           <section id="cards" class="tab-panel" role="tabpanel" aria-labelledby="tab-cards" hidden>
             <div class="image-gallery">
               <figure class="gallery-item">
-                <img src="assets/img/CS1.jpg" alt="Card Search Syntax">
+                <button class="image-expand-button" type="button" aria-label="Expand Card Search Syntax image">
+                  <img src="assets/img/CS1.webp" width="900" height="1754" loading="lazy" decoding="async" alt="Card Search Syntax">
+                </button>
                 <figcaption>Card Search</figcaption>
               </figure>
               <figure class="gallery-item">
-                <img src="assets/img/CS2.jpg" alt="Card Display">
+                <button class="image-expand-button" type="button" aria-label="Expand Card Display image">
+                  <img src="assets/img/CS2.webp" width="900" height="1753" loading="lazy" decoding="async" alt="Card Display">
+                </button>
                 <figcaption>Card Display</figcaption>
               </figure>
               <figure class="gallery-item">
-                <img src="assets/img/CS3.jpg" alt="Filtered Card Search">
+                <button class="image-expand-button" type="button" aria-label="Expand Filtered Card Search image">
+                  <img src="assets/img/CS3.webp" width="900" height="1754" loading="lazy" decoding="async" alt="Filtered Card Search">
+                </button>
                 <figcaption>Card Search Via Syntax</figcaption>
               </figure>
             </div>
@@ -95,11 +109,15 @@
           <section id="faq" class="tab-panel" role="tabpanel" aria-labelledby="tab-faq" hidden>
             <div class="image-gallery">
               <figure class="gallery-item">
-                <img src="assets/img/FAQ1.jpg" alt="FAQ and clarifications about Abandon and Flow cost">
+                <button class="image-expand-button" type="button" aria-label="Expand FAQ about Abandon and Flow cost image">
+                  <img src="assets/img/FAQ1.webp" width="900" height="1754" loading="lazy" decoding="async" alt="FAQ and clarifications about Abandon and Flow cost">
+                </button>
                 <figcaption>FAQs and Clarifications</figcaption>
               </figure>
               <figure class="gallery-item">
-                <img src="assets/img/FAQ2.jpg" alt="FAQ and clarifications about Gangplank">
+                <button class="image-expand-button" type="button" aria-label="Expand FAQ about Gangplank image">
+                  <img src="assets/img/FAQ2.webp" width="900" height="1754" loading="lazy" decoding="async" alt="FAQ and clarifications about Gangplank">
+                </button>
                 <figcaption>FAQs and Clarification Search</figcaption>
               </figure>
             </div>
@@ -108,10 +126,15 @@
       </div>
     </div>
 
+    <dialog class="image-lightbox" aria-label="Expanded feature image">
+      <button class="image-lightbox-close" type="button" aria-label="Close expanded image">&times;</button>
+      <img alt="">
+    </dialog>
+
     <footer>
       Pocket Judge was created under Riot Games' "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
   </body>
 </html>
