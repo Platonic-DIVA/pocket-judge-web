@@ -112,11 +112,19 @@ html {
 }
 body {
   max-width:800px;
-  margin:25px auto;
+  min-height:100vh;
+  margin:0 auto;
+  padding-top:95px;
+  box-sizing:border-box;
+  display:flex;
+  flex-direction:column;
 }
 header, #content { 
   background: rgba(0,0,0,.8); 
   color:#FFFFFF; 
+}
+#container {
+  flex:1;
 }
 footer {
   background: rgba(0,0,0,.8); 
@@ -214,8 +222,35 @@ ul.product li a.active {
   text-align: center;
 }
 
+.google-play-badge {
+  width: 180px;
+  height: auto;
+  max-width: 100%;
+}
+
 .app-page #header {
   background: transparent;
+}
+
+#header {
+  background: transparent;
+  text-align: center;
+}
+
+#header h1 {
+  color: #EC7A21;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+#header h2 {
+  font-size: 2.4rem;
+  font-weight: 400;
+}
+
+#header h1,
+#header h2 {
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
 }
 
 /* Rules tab gallery */
