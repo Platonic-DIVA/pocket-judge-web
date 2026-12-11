@@ -18,6 +18,7 @@
     
     // Now show the region specified in the URL hash
     $(region).show();
+    $('#home-github-badge').toggle(region === '#home');
     
     // Highlight the menu link associated with this region by adding the .active CSS class
     $('.main-menu a[href="'+ region +'"]').addClass('active'); 

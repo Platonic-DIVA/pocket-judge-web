@@ -109,6 +109,7 @@ html, #container, .inner { background-color:transparent;}
 html {
   background:url(background.jpg) center center no-repeat fixed;
   background-size:cover;
+  scrollbar-gutter: stable both-edges;
 }
 body {
   max-width:800px;
@@ -125,6 +126,13 @@ header, #content {
 }
 #container {
   flex:1;
+  display:flex;
+  flex-direction:column;
+}
+.inner {
+  flex:1;
+  display:flex;
+  flex-direction:column;
 }
 footer {
   background: rgba(0,0,0,.8); 
@@ -222,10 +230,102 @@ ul.product li a.active {
   text-align: center;
 }
 
-.google-play-badge {
-  width: 180px;
-  height: auto;
+.store-badges {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  column-gap: 12px;
+}
+
+.store-badges a:first-child {
+  justify-self: end;
+}
+
+.store-badges a:last-child {
+  justify-self: start;
+}
+
+.store-badges a {
   max-width: 100%;
+}
+
+.store-badge {
+  width: auto;
+  height: 54px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* The Google badge PNG has transparent vertical padding around its artwork. */
+.google-play-badge {
+  height: 81px;
+}
+
+.github-badge-row {
+  margin-top:auto;
+  margin-bottom:auto;
+  text-align: center;
+}
+
+.github-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: 180px;
+  max-width: 100%;
+  height: 54px;
+  box-sizing: border-box;
+  padding: 4px 8px;
+  border: 2px solid #8A8A8A;
+  border-radius: 10px;
+  background: #000000;
+  color: #FFFFFF;
+  font-family: Arial, sans-serif;
+  text-align: left;
+  text-decoration: none;
+  line-height: 1;
+}
+
+.github-badge-icon {
+  display: block;
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #FFFFFF;
+}
+
+.github-badge-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.github-badge-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.github-badge-kicker {
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+.github-badge-name {
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+
+.github-badge:hover {
+  border-color: #EC7A21;
+}
+
+.github-badge:focus-visible {
+  outline: 3px solid #EC7A21;
+  outline-offset: 3px;
 }
 
 .app-page #header {
@@ -234,7 +334,18 @@ ul.product li a.active {
 
 #header {
   background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   text-align: center;
+}
+
+.home-hero-title {
+  transform: translateX(-13.2px);
+}
+
+.home-hero-subtitle {
+  transform: translateX(-6.6px);
 }
 
 #header h1 {
