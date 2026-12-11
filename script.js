@@ -15,10 +15,13 @@
     // Remove any active classes on the main-menu
     $('.main-menu a').removeClass('active');
     var region = location.hash.toString() || $('.main-menu a:first').attr('href');
+    if (region === '#about' || region === '#contact') {
+      window.location.replace(region.slice(1) + '.html');
+      return;
+    }
     
     // Now show the region specified in the URL hash
     $(region).css('display', region === '#home' ? 'flex' : 'block');
-    
     // Highlight the menu link associated with this region by adding the .active CSS class
     $('.main-menu a[href="'+ region +'"]').addClass('active'); 
 

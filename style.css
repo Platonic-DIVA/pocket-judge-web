@@ -107,8 +107,6 @@ blockquote p:last-child {
 /* Full size background image */
 html, #container, .inner { background-color:transparent;}
 html {
-  background:url(background.jpg) center center no-repeat fixed;
-  background-size:cover;
   overflow-x:clip;
 }
 body {
@@ -119,6 +117,19 @@ body {
   box-sizing:border-box;
   display:flex;
   flex-direction:column;
+  isolation:isolate;
+}
+body::before {
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  background-color:#000000;
+  background-image:url("assets/background.jpg");
+  background-position:calc(50% - 24px) center;
+  background-repeat:no-repeat;
+  background-size:cover;
 }
 header, #content { 
   background: rgba(0,0,0,.8); 
@@ -250,6 +261,16 @@ ul.product li a.active {
     font-weight: 700;
 }
 
+.top-header-logo {
+  flex:0 0 70px;
+  width:70px;
+  height:70px;
+}
+
+.top-header-logo img {
+  display:block;
+}
+
 .app-gallery-title {
   color: #EC7A21;
   font-weight: 700;
@@ -368,8 +389,8 @@ ul.product li a.active {
   transform: translateX(-13.2px);
 }
 
-.home-hero-subtitle {
-  transform: translateX(-6.6px);
+.home-hero-title.section-page-title {
+  transform:none;
 }
 
 #header h1 {
@@ -378,13 +399,7 @@ ul.product li a.active {
   margin-bottom: 0.5rem;
 }
 
-#header h2 {
-  font-size: 2.4rem;
-  font-weight: 400;
-}
-
-#header h1,
-#header h2 {
+#header h1 {
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
 }
 
