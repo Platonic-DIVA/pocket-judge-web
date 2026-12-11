@@ -109,6 +109,7 @@ html, #container, .inner { background-color:transparent;}
 html {
   background:url(background.jpg) center center no-repeat fixed;
   background-size:cover;
+  overflow-x:clip;
 }
 body {
   max-width:800px;
@@ -132,6 +133,24 @@ header, #content {
   flex:1;
   display:flex;
   flex-direction:column;
+}
+body:not(.app-page) #content {
+  background:transparent;
+  display:flex;
+  flex:1;
+  flex-direction:column;
+}
+body:not(.app-page) #home {
+  flex:1;
+  flex-direction:column;
+}
+body:not(.app-page) #about,
+body:not(.app-page) #contact,
+.home-content-panel {
+  background:rgba(0,0,0,.8);
+}
+.home-content-panel {
+  display:flow-root;
 }
 footer {
   background:#000000;
@@ -269,8 +288,6 @@ ul.product li a.active {
 }
 
 .github-badge-row {
-  margin-top:auto;
-  margin-bottom:auto;
   text-align: center;
 }
 
