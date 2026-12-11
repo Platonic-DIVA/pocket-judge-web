@@ -208,23 +208,31 @@ ul.product li a.active {
     font-weight: 700;
 }
 
+.app-gallery-title {
+  color: #EC7A21;
+  font-weight: 700;
+  text-align: center;
+}
+
+.app-page #header {
+  background: transparent;
+}
+
 /* Rules tab gallery */
 .menu-buttons {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
   padding: 24px 30px 18px;
-  background: rgba(27, 49, 67, 0.96);
-  border-bottom: 1px solid rgba(239, 109, 61, 0.28);
+  background: #1B3143;
+  border-bottom: 1px solid #263a49;
 }
 
 .tab-button {
   min-height: 84px;
   border: 1px solid rgba(207, 210, 218, 0.22);
   border-radius: 8px;
-  background:
-    linear-gradient(135deg, rgba(255, 255, 255, 0.06), transparent),
-    #172735;
+  background: #172735;
   color: #cfd2da;
   cursor: pointer;
   display: flex;
@@ -234,39 +242,28 @@ ul.product li a.active {
   gap: 4px;
   padding: 14px 18px;
   text-align: left;
-  transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
+  transition: border-color 160ms ease, background 160ms ease, color 160ms ease;
 }
 
 .tab-button:hover {
-  transform: translateY(-2px);
-  border-color: rgba(236, 125, 36, 0.7);
+  border-color: #EC7A21;
 }
 
 .tab-button:focus-visible {
-  outline: 3px solid #ef6d3d;
+  outline: 3px solid #EC7A21;
   outline-offset: 3px;
 }
 
 .tab-button.active {
-  border-color: #ef6d3d;
-  background:
-    linear-gradient(135deg, rgba(236, 125, 36, 0.22), transparent),
-    #263a49;
-  color: #ffffff;
-  box-shadow: inset 0 -4px 0 #ef6d3d;
+  border-color: #EC7A21;
+  background: #263a49;
+  color: #EC7A21;
 }
 
 .tab-label {
   font-size: 2rem;
   font-weight: 700;
   line-height: 1.2;
-}
-
-.tab-count {
-  color: #ef9a72;
-  font-size: 1.2rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
 }
 
 .tab-panel {
@@ -285,7 +282,8 @@ ul.product li a.active {
   gap: 16px;
 }
 
-#core .image-gallery {
+#core .image-gallery,
+#faq .image-gallery {
   grid-template-columns: repeat(auto-fit, minmax(220px, 236px));
   justify-content: center;
 }
@@ -307,7 +305,7 @@ ul.product li a.active {
 
 .gallery-item figcaption {
   padding: 12px 14px;
-  color: #ef9a72;
+  color: #EC7A21;
   font-weight: 700;
 }
 
